@@ -34,9 +34,9 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: [{ url: "/esb-blue-logo.png", type: "image/png" }],
-    shortcut: "/esb-blue-logo.png",
-    apple: "/esb-blue-logo.png",
+    icon: [{ url: "/esb-brand-v2.svg", type: "image/svg+xml" }],
+    shortcut: "/esb-brand-v2.svg",
+    apple: "/esb-brand-v2.svg",
   },
   openGraph: {
     type: "website",
@@ -69,7 +69,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         slogan: ESB_BRAND.tagline,
         logo: {
           "@type": "ImageObject",
-          url: `${ESB_BRAND.siteUrl}/esb-blue-logo.png`,
+          url: `${ESB_BRAND.siteUrl}/esb-brand-v2.svg`,
         },
         sameAs: [
           `${ESB_BRAND.siteUrl}/`,
