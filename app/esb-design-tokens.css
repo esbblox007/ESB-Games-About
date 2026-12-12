@@ -1,0 +1,41 @@
+/* ESB Design System v1.0.0 — canonical, framework-independent tokens.
+ * Product adapters must preserve account appearance preferences and editor surfaces.
+ * Vendored copies must match this file; do not load CSS from another live product.
+ */
+:root {
+  --esb-font: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --esb-bg: #0b1120;
+  --esb-surface: #111827;
+  --esb-raised: #1b2537;
+  --esb-border: #293548;
+  --esb-text: #f8fafc;
+  --esb-muted: #94a3b8;
+  --esb-purple: #7c3aed;
+  --esb-primary: var(--esb-purple);
+  --esb-primary-hover: #6d28d9;
+  --esb-focus: #c4b5fd;
+  --esb-radius-button: 8px;
+  --esb-radius-card: 12px;
+  --esb-radius-dialog: 16px;
+  --esb-control-height: 40px;
+  --esb-space: 4px;
+  --esb-success: #4ade80;
+  --esb-warning: #fbbf24;
+  --esb-danger: #f87171;
+}
+html[data-esb-theme="light"] {
+  --esb-bg:#f5f7fb; --esb-surface:#fff; --esb-raised:#e8edf5; --esb-border:#cbd5e1;
+  --esb-text:#172033; --esb-muted:#475569; --esb-focus:#6d28d9;
+}
+@media(prefers-color-scheme:light) {
+  html[data-esb-theme="system"] {
+    --esb-bg:#f5f7fb; --esb-surface:#fff; --esb-raised:#e8edf5; --esb-border:#cbd5e1;
+    --esb-text:#172033; --esb-muted:#475569; --esb-focus:#6d28d9;
+  }
+}
+html[data-esb-accent="blue"] {--esb-primary:#1d4ed8;--esb-primary-hover:#1e40af}
+html[data-esb-accent="green"] {--esb-primary:#047857;--esb-primary-hover:#065f46}
+html[data-esb-accent="orange"] {--esb-primary:#b45309;--esb-primary-hover:#92400e}
+html[data-esb-accent="red"] {--esb-primary:#b91c1c;--esb-primary-hover:#991b1b}
+html[data-esb-accent="pink"] {--esb-primary:#be185d;--esb-primary-hover:#9d174d}
+html[data-esb-accent="cyan"] {--esb-primary:#0e7490;--esb-primary-hover:#155e75}

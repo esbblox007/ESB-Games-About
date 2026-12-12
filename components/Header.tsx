@@ -12,7 +12,7 @@ const nav = [
   ["Home", "/"],
   ["About", "/about"],
   ["Creator Hub", "/developer-hub"],
-  ["Families", "/parental-controls"],
+  ["Families", "https://family.esbgames.com"],
   ["News", "/news"],
   ["Careers", "/careers"],
   ["Support", "/support"],
@@ -103,7 +103,7 @@ function HeaderAccount({ mobile = false }: { mobile?: boolean }) {
         <a href={settingsUrl}>Settings</a>
         <button type="button" onClick={() => void copyId()}>{copied ? "User ID copied" : "Copy User ID"}</button>
         <a href={switchAccountsUrl}>Switch accounts</a>
-        <button type="button" className="danger" onClick={() => void signOut()}>Sign out</button>
+        <button type="button" className="danger" onClick={() => void signOut()}>Log out</button>
       </div>
     );
   }
@@ -120,7 +120,7 @@ function HeaderAccount({ mobile = false }: { mobile?: boolean }) {
         <button role="menuitem" type="button" onClick={() => void copyId()}>{copied ? "User ID copied" : "Copy User ID"}</button>
         <a role="menuitem" href={switchAccountsUrl}>Switch accounts</a>
         <div className="header-account-menu-separator" />
-        <button role="menuitem" type="button" className="danger" onClick={() => void signOut()}>Sign out</button>
+        <button role="menuitem" type="button" className="danger" onClick={() => void signOut()}>Log out</button>
       </div> : null}
     </div>
   );

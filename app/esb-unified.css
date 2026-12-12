@@ -1,0 +1,6 @@
+/* ESB Design System v1 — corporate site. Retain campaign art and editorial layouts. */
+:root{--bg:var(--esb-bg);--bg-soft:var(--esb-surface);--panel:var(--esb-surface);--panel-strong:var(--esb-raised);--border:var(--esb-border);--purple:var(--esb-primary);--text:var(--esb-text);--muted:var(--esb-muted)}
+.button-primary{background:var(--esb-primary);color:#fff;border-color:transparent;border-radius:var(--esb-radius-button)}
+.button-primary:hover{background:var(--esb-primary-hover)}
+.button-secondary{border-radius:var(--esb-radius-button)}
+.button:focus-visible{outline:2px solid var(--esb-focus);outline-offset:2px}
