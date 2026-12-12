@@ -63,7 +63,7 @@ export async function GET() {
             h("div", { key: "brand", style: { display: "flex", alignItems: "center" } }, [
               h("img", {
                 key: "logo",
-                src: site + "/esb-blue-logo.png",
+                src: site + "/esb-brand-v2.svg",
                 width: 38,
                 height: 38,
                 style: { objectFit: "contain", marginRight: "12px" },
