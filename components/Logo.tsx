@@ -6,7 +6,7 @@ export default function Logo() {
     <Link href="/" className="brand" aria-label="ESB Games home">
       <span className="brand-mark" aria-hidden="true">
         <Image
-          src="/esb-blue-logo.png"
+          src="/esb-brand-v2.svg"
           alt=""
           width={58}
           height={58}
