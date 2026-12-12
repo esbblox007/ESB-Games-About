@@ -17,7 +17,7 @@ import SupportStaffProfileEnhancements from "@/components/SupportStaffProfileEnh
 import { ESB_BRAND } from "@/lib/site-config";
 
 export const metadata: Metadata = {
-  title: { default: `ESB Games — ${ESB_BRAND.tagline}`, template: "%s | ESB Games" },
+  title: { default: "ESB Games - Discover, belong & build", template: "%s · ESB Games" },
   description: "Discover ESB Games, a connected gaming and creator ecosystem being built for players, creators, families and communities.",
   metadataBase: new URL(ESB_BRAND.siteUrl),
   applicationName: "ESB Games",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     siteName: ESB_BRAND.name,
-    title: `ESB Games — ${ESB_BRAND.tagline}`,
+    title: "ESB Games - Discover, belong & build",
     description: "A connected gaming and creator ecosystem where people can discover, belong and build.",
     url: ESB_BRAND.siteUrl,
     images: [{ url: "/og-preview", alt: "ESB Games platform interface" }],
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `ESB Games — ${ESB_BRAND.tagline}`,
+    title: "ESB Games - Discover, belong & build",
     description: "A connected gaming and creator ecosystem where people can discover, belong and build.",
     images: ["/og-preview"],
   },
