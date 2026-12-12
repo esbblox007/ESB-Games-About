@@ -27,9 +27,9 @@ export default function Footer() {
             {socials.map((item) => <a key={item.label} href={item.href} aria-label={`${item.label} — ESB Games`} target="_blank" rel="noreferrer">{item.icon}</a>)}
           </div>
         </div>
-        <div><strong>PLATFORM</strong><a href="https://esbgames.com">ESB Games</a><Link href="/developer-hub">Creator Hub</Link><Link href="/download">Downloads</Link><Link href="/subscriptions">Subscriptions</Link></div>
+        <div><strong>PLATFORM</strong><a href="https://esbgames.com">ESB Play</a><a href="https://studio.esbgames.com">ESB Studio</a><a href="https://groups.esbgames.com">ESB Groups</a><Link href="/developer-hub">Creator Hub</Link><Link href="/download">Downloads</Link><Link href="/subscriptions">Subscriptions</Link></div>
         <div><strong>COMPANY</strong><Link href="/about">About</Link><Link href="/news">News</Link><Link href="/documentation">Documentation</Link><Link href="/careers">Careers</Link></div>
-        <div><strong>SUPPORT</strong><Link href="/help">Help</Link><Link href="/help/trust-safety">Trust &amp; Safety</Link><Link href="/support#contact-support">Contact Support</Link><Link href="/parental-controls">Family Centre</Link><a href={ESB_BRAND.statusUrl}>Service Status</a></div>
+        <div><strong>SUPPORT</strong><Link href="/help">Help</Link><Link href="/help/trust-safety">Trust &amp; Safety</Link><Link href="/support#contact-support">Contact Support</Link><a href="https://family.esbgames.com">ESB Family Centre</a><a href={ESB_BRAND.statusUrl}>ESB Status</a></div>
       </div>
       <div className="home-footer-bottom">
         <span>© {new Date().getFullYear()} ESB Games. All rights reserved. {ESB_BRAND.tagline}</span>
