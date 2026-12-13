@@ -6,3 +6,19 @@ out
 .vercel
 *.log
 .DS_Store
+
+# Local environment and credential artifacts
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+.netrc
+.pypirc
+credentials.json
+service-account*.json
